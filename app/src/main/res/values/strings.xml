@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">List</string>
+    <string-array name="dropdownMenu">
+        <item>IDGS</item>
+        <item>TIDSM</item>
+        <item>LDGS</item>
+        <item>ITIID</item>
+    </string-array>
+</resources>
